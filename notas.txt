@@ -1,0 +1,8 @@
+instalar pacotes: uv add "pacotes"
+
+instalar ferramentas:
+  uv tool install ruff
+  uv tool install pyright
+
+configurar git:
+
