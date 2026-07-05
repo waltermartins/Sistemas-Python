@@ -6,3 +6,43 @@ instalar ferramentas:
 
 configurar git:
 
+  criar a chave ssh: ssh-keygen.exe
+  copiar a chave criada
+
+  no git:
+  settings, chave ssh, nova chave ssh
+
+  Criar o repositório
+  copiar a url do repositório
+
+  # Inicia o repositório
+  git init # Não precisa fazer isso se a uv já fez
+
+  # Configura usuário global
+  git config --global user.name "Seu Nome"
+  git config --global user.email "seu@email.com"
+
+  # Padroniza branches para 'main'
+  git config --global init.defaultBranch main
+  git branch -m main
+
+  # Padroniza finais de linha para multiplataforma
+  git config --global core.autocrlf input
+  git config --global core.eol lf
+
+  git config --list --global
+
+  # Primeiro commit
+  git add .
+  git commit -m "initial"
+
+  # Configurar o repositório
+  git remote add origin URL_copiada
+  git push origin main -u
+
+  # Nos próximos
+  git add .
+  git commit -m "MENSAGEM"
+  git push
+
+
